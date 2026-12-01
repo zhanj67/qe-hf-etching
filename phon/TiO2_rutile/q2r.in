@@ -1,0 +1,3 @@
+&input
+  fildyn = 'TiO2_rutile.dyn', zasr = 'crystal', flfrc = 'TiO2_rutile.fc'
+/

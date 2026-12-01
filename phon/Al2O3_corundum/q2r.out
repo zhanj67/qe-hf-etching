@@ -1,0 +1,94 @@
+
+     Program Q2R v.7.2 starts on 27Nov2026 at  3: 9:31 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI), running on     1 processors
+
+     MPI processes distributed on     1 nodes
+     0 MiB available memory on the printing compute node when the environment starts
+
+
+  reading grid info from file Al2O3_corundum.dyn0    
+
+  reading force constants from file Al2O3_corundum.dyn1
+ macroscopic fields = T
+   3.27377   0.00000  -0.00000
+   0.00000   3.27377   0.00000
+  -0.00000  -0.00000   3.23767
+  na=            1
+  -1.98236   0.08665  -0.23607
+   0.08665  -2.08242  -0.13629
+  -0.31893  -0.18414  -2.01221
+  na=            2
+  -1.98236  -0.08665   0.23607
+  -0.08665  -2.08242  -0.13629
+   0.31893  -0.18414  -2.01221
+  na=            3
+  -2.13245   0.00000   0.00000
+   0.00000  -1.93234   0.27259
+   0.00000   0.36827  -2.01221
+  na=            4
+  -2.13245  -0.00000   0.00000
+  -0.00000  -1.93234   0.27259
+  -0.00000   0.36827  -2.01221
+  na=            5
+   2.99153  -0.03437  -0.00000
+   0.03437   2.99153  -0.00000
+  -0.00000   0.00000   2.96070
+  na=            6
+   2.99153   0.03437  -0.00000
+  -0.03437   2.99153   0.00000
+   0.00000   0.00000   2.96070
+  na=            7
+   2.99153  -0.03437   0.00000
+   0.03437   2.99153  -0.00000
+   0.00000  -0.00000   2.96070
+  na=            8
+   2.99153   0.03437  -0.00000
+  -0.03437   2.99153  -0.00000
+  -0.00000   0.00000   2.96070
+  na=            9
+  -1.98236  -0.08665   0.23607
+  -0.08665  -2.08242  -0.13629
+   0.31893  -0.18414  -2.01221
+  na=           10
+  -1.98236   0.08665  -0.23607
+   0.08665  -2.08242  -0.13629
+  -0.31893  -0.18414  -2.01221
+  Norm of the difference between old and new effective charges:    0.12541046778272324502
+  nqs=            1
+ q=   0.00000000  0.00000000  0.00000000
+  reading force constants from file Al2O3_corundum.dyn2
+  nqs=            3
+ q=   0.00000000  0.62196097 -0.19741236
+ q=  -0.53863400  0.31098048  0.19741236
+ q=   0.53863400  0.31098048  0.19741236
+  reading force constants from file Al2O3_corundum.dyn3
+  nqs=            3
+ q=   0.53863400  0.31098048 -0.39482471
+ q=   0.53863400 -0.31098048  0.39482471
+ q=   0.00000000  0.62196097  0.39482471
+  reading force constants from file Al2O3_corundum.dyn4
+  nqs=            1
+ q=   0.00000000  0.00000000 -0.59223707
+
+      q-space grid ok, #points =    8
+
+      fft-check warning: sum of imaginary terms = 8.909778E-08
+
+     Q2R          :      0.01s CPU      0.01s WALL
+
+
+   This run was terminated on:   3: 9:31  27Nov2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=

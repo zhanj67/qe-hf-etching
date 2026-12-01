@@ -1,0 +1,86 @@
+
+     Program Q2R v.7.2 starts on 27Nov2026 at  3:45:33 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI), running on     1 processors
+
+     MPI processes distributed on     1 nodes
+     0 MiB available memory on the printing compute node when the environment starts
+
+
+  reading grid info from file AlF3_alpha.dyn0    
+
+  reading force constants from file AlF3_alpha.dyn1
+ macroscopic fields = T
+   1.93908   0.00000   0.00000
+  -0.00000   1.93908  -0.00000
+  -0.00000  -0.00000   1.94142
+  na=            1
+  -1.14882  -0.25206   0.37341
+  -0.25206  -0.85777   0.21559
+   0.37390   0.21587  -1.00919
+  na=            2
+  -0.71224   0.00000  -0.00000
+  -0.00000  -1.29435  -0.43118
+   0.00000  -0.43174  -1.00919
+  na=            3
+  -1.14882   0.25206  -0.37341
+   0.25206  -0.85777   0.21559
+  -0.37390   0.21587  -1.00919
+  na=            4
+  -1.14882   0.25206  -0.37341
+   0.25206  -0.85777   0.21559
+  -0.37390   0.21587  -1.00919
+  na=            5
+   2.98245  -0.10677   0.00000
+   0.10677   2.98245   0.00000
+  -0.00000   0.00000   3.00015
+  na=            6
+   2.98245   0.10677  -0.00000
+  -0.10677   2.98245   0.00000
+   0.00000   0.00000   3.00015
+  na=            7
+  -0.71224   0.00000   0.00000
+   0.00000  -1.29435  -0.43118
+  -0.00000  -0.43174  -1.00919
+  na=            8
+  -1.14882  -0.25206   0.37341
+  -0.25206  -0.85777   0.21559
+   0.37390   0.21587  -1.00919
+  Norm of the difference between old and new effective charges:    0.03359226619219043974
+  nqs=            1
+ q=   0.00000000  0.00000000  0.00000000
+  reading force constants from file AlF3_alpha.dyn2
+  nqs=            3
+ q=   0.00000000  0.58479374 -0.20284545
+ q=  -0.50644623  0.29239687  0.20284545
+ q=   0.50644623  0.29239687  0.20284545
+  reading force constants from file AlF3_alpha.dyn3
+  nqs=            3
+ q=   0.50644623  0.29239687 -0.40569089
+ q=   0.50644623 -0.29239687  0.40569089
+ q=  -0.00000000  0.58479374  0.40569089
+  reading force constants from file AlF3_alpha.dyn4
+  nqs=            1
+ q=   0.00000000  0.00000000 -0.60853634
+
+      q-space grid ok, #points =    8
+
+      fft-check warning: sum of imaginary terms = 3.078708E-08
+
+     Q2R          :      0.01s CPU      0.01s WALL
+
+
+   This run was terminated on:   3:45:33  27Nov2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=

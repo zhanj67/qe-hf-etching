@@ -1,0 +1,5 @@
+phonons TiO2_rutile
+&inputph
+  prefix = 'TiO2_rutile', outdir = './tmp', fildyn = 'TiO2_rutile.dyn',
+  tr2_ph = 1.0d-15, ldisp = .true., nq1 = 2, nq2 = 2, nq3 = 3
+/

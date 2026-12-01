@@ -1,0 +1,3 @@
+&input
+  fildyn = 'Al2O3_corundum.dyn', zasr = 'crystal', flfrc = 'Al2O3_corundum.fc'
+/

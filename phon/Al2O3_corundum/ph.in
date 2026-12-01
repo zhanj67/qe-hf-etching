@@ -1,0 +1,5 @@
+phonons Al2O3_corundum
+&inputph
+  prefix = 'Al2O3_corundum', outdir = './tmp', fildyn = 'Al2O3_corundum.dyn',
+  tr2_ph = 1.0d-15, ldisp = .true., nq1 = 2, nq2 = 2, nq3 = 2
+/

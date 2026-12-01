@@ -1,0 +1,7 @@
+tmp*/
+__pycache__/
+*.nohup
+*.status
+*.UPF
+*.save/
+.DS_Store

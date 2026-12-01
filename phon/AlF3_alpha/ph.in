@@ -1,0 +1,5 @@
+phonons AlF3_alpha
+&inputph
+  prefix = 'AlF3_alpha', outdir = './tmp', fildyn = 'AlF3_alpha.dyn',
+  tr2_ph = 1.0d-15, ldisp = .true., nq1 = 2, nq2 = 2, nq3 = 2
+/

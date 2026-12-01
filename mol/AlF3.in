@@ -1,0 +1,49 @@
+&CONTROL
+   calculation      = 'relax'
+   tstress          = .false.
+   tprnfor          = .true.
+   outdir           = './tmp_AlF3'
+   prefix           = 'AlF3'
+   etot_conv_thr    = 1e-05
+   forc_conv_thr    = 0.0001
+   pseudo_dir       = '/Users/6127qaz/q-e-qe-7.2/pseudo_pbe'
+/
+&SYSTEM
+   ecutwfc          = 55
+   ecutrho          = 580
+   nosym            = .true.
+   assume_isolated  = 'mt'
+   ntyp             = 2
+   nat              = 4
+   ibrav            = 0
+/
+&ELECTRONS
+   conv_thr         = 1e-09
+   mixing_beta      = 0.5
+/
+&IONS
+   ion_dynamics     = 'bfgs'
+/
+&CELL
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+Al 26.9815385 Al.pbe-n-rrkjus_psl.1.0.0.UPF
+F 18.998403163 F.pbe-n-rrkjus_psl.1.0.0.UPF
+
+K_POINTS gamma
+
+CELL_PARAMETERS angstrom
+14.00000000000000 0.00000000000000 0.00000000000000
+0.00000000000000 14.50000000000000 0.00000000000000
+0.00000000000000 0.00000000000000 15.00000000000000
+
+ATOMIC_POSITIONS angstrom
+Al 7.0162434536 6.8338824359 7.4947182825  
+F 6.9892703138 8.4886540763 7.4769846130  
+F 5.5971664554 6.0123879310 7.5031903910  
+F 8.4177879585 6.0346210794 7.4793985929  
+

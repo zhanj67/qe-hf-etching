@@ -1,0 +1,3 @@
+&input
+  fildyn = 'AlF3_alpha.dyn', zasr = 'crystal', flfrc = 'AlF3_alpha.fc'
+/

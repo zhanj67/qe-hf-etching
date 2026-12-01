@@ -1,0 +1,50 @@
+&CONTROL
+   calculation      = 'relax'
+   tstress          = .false.
+   tprnfor          = .true.
+   outdir           = './tmp_TiF4'
+   prefix           = 'TiF4'
+   etot_conv_thr    = 1e-05
+   forc_conv_thr    = 0.0001
+   pseudo_dir       = '/Users/6127qaz/q-e-qe-7.2/pseudo_pbe'
+/
+&SYSTEM
+   ecutwfc          = 55
+   ecutrho          = 580
+   nosym            = .true.
+   assume_isolated  = 'mt'
+   ntyp             = 2
+   nat              = 5
+   ibrav            = 0
+/
+&ELECTRONS
+   conv_thr         = 1e-09
+   mixing_beta      = 0.5
+/
+&IONS
+   ion_dynamics     = 'bfgs'
+/
+&CELL
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+Ti 47.867 Ti.pbe-spn-rrkjus_psl.1.0.0.UPF
+F 18.998403163 F.pbe-n-rrkjus_psl.1.0.0.UPF
+
+K_POINTS gamma
+
+CELL_PARAMETERS angstrom
+14.00000000000000 0.00000000000000 0.00000000000000
+0.00000000000000 14.50000000000000 0.00000000000000
+0.00000000000000 0.00000000000000 15.00000000000000
+
+ATOMIC_POSITIONS angstrom
+Ti 7.0162434536 7.2438824359 7.4947182825  
+F 8.0054067876 8.2747905501 8.4931210868  
+F 8.0335845914 6.2262514572 6.4870539172  
+F 5.9813698225 8.2807575531 6.4632621191  
+F 5.9806393542 6.2300229827 8.5274741682  
+

@@ -1,0 +1,53 @@
+&CONTROL
+   calculation      = 'vc-relax'
+   tstress          = .true.
+   tprnfor          = .true.
+   outdir           = './tmp_TiO2_rutile'
+   prefix           = 'TiO2_rutile'
+   etot_conv_thr    = 1e-05
+   forc_conv_thr    = 0.0001
+   pseudo_dir       = '/Users/6127qaz/q-e-qe-7.2/pseudo_pbe'
+/
+&SYSTEM
+   ecutwfc          = 55
+   ecutrho          = 580
+   occupations      = 'fixed'
+   ntyp             = 2
+   nat              = 6
+   ibrav            = 0
+/
+&ELECTRONS
+   conv_thr         = 1e-09
+   mixing_beta      = 0.5
+/
+&IONS
+   ion_dynamics     = 'bfgs'
+/
+&CELL
+   cell_dynamics    = 'bfgs'
+   press_conv_thr   = 0.5
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+Ti 47.867 Ti.pbe-spn-rrkjus_psl.1.0.0.UPF
+O 15.999 O.pbe-n-rrkjus_psl.1.0.0.UPF
+
+K_POINTS automatic
+5 5 8  0 0 0
+
+CELL_PARAMETERS angstrom
+4.59400000000000 0.00000000000000 0.00000000000000
+0.00000000000000 4.59400000000000 0.00000000000000
+0.00000000000000 0.00000000000000 2.95900000000000
+
+ATOMIC_POSITIONS angstrom
+Ti 0.0000000000 0.0000000000 0.0000000000  
+Ti 2.2970000000 2.2970000000 1.4795000000  
+O 1.4002512000 1.4002512000 0.0000000000  
+O 3.1937488000 3.1937488000 0.0000000000  
+O 0.8967488000 3.6972512000 1.4795000000  
+O 3.6972512000 0.8967488000 1.4795000000  
+
